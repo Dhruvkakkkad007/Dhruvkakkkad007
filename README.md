@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️I am a Full-Stack Developer with a strong interest in building scalable web applications using React.js, Next.js, Node.js, Express.js, and SQL, while continuously exploring modern technologies and software development practices.</em></em>
+- <em><em>I am a Full-Stack Developer with a strong interest in building scalable web applications using React.js, Next.js, Node.js, Express.js, and SQL, while continuously exploring modern technologies and software development practices.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
